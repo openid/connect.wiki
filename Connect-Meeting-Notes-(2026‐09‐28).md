@@ -12,7 +12,7 @@
 - Brian Campbell (Ping Identity)  
 - Gail Hodges (Executive Director, OpenID Foundation)  
 - Dima Postnikov (joined late)  
-- Val Saidor (Palo Alto Networks; first time attending)
+- Val Saidor (Guest; first time attending)
 
 ## 1\. Introductions
 
